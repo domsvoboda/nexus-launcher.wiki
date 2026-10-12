@@ -26,6 +26,7 @@ The locked line applies to two components:
 | [`xodus-launch-chain.patch`](https://github.com/domsvoboda/xodus-nexus/blob/main/assets/xodus-launch-chain.patch) | Xodus CLI | Nested/child executables cannot start |
 | [`xodus-memfd-path.patch`](https://github.com/domsvoboda/xodus-nexus/blob/main/assets/xodus-memfd-path.patch) | Xodus CLI | Exe map entries need Unix names; signal exits reported as `0` |
 | [`xodus-real-launch-images.patch`](https://github.com/domsvoboda/xodus-nexus/blob/main/assets/xodus-real-launch-images.patch) | Xodus CLI | Protected launchers need the real materialized executable image |
+| [`xodus-store-license.patch`](https://github.com/domsvoboda/xodus-nexus/blob/main/assets/xodus-store-license.patch) | Xodus CLI | `XStoreQueryLicenseTokenAsync` needs real Store license receipts |
 | [`xgameruntime-shared-foundation.patch`](https://github.com/domsvoboda/xodus-nexus/blob/main/assets/xgameruntime-shared-foundation.patch) | XGameRuntime | Full PR #28 + account/token/Store/package/event/cloud-save line |
 | [`xgameruntime-taskqueue-lifecycle-experimental.patch`](https://github.com/domsvoboda/xodus-nexus/blob/main/assets/xgameruntime-taskqueue-lifecycle-experimental.patch) | XGameRuntime | Queue termination announced before callbacks drain |
 | [`xgameruntime-async-provider-experimental.patch`](https://github.com/domsvoboda/xodus-nexus/blob/main/assets/xgameruntime-async-provider-experimental.patch) | XGameRuntime | Async provider completion/lifetime handling |
@@ -41,8 +42,8 @@ and
 
 ## Nexus backend
 
-The backend uses a fixed upstream Xodus commit (patch line `linux-run-v8`)
-and the seven ordered, SHA-256-verified patches above. The original game
+The backend uses a fixed upstream Xodus commit (patch line `linux-run-v9`)
+and the eight ordered, SHA-256-verified patches above. The original game
 installation is never rewritten; launch views are temporary and removed after
 Wine exits.
 
@@ -97,6 +98,18 @@ run. The patch materializes the actual game executable in the temporary
 launch view under its original name instead of redirecting it to a stub,
 while keeping the original encrypted sibling DLL mappings intact. The game's
 genuine launcher and anti-cheat setup are never bypassed or rewritten.
+
+### `xodus-store-license.patch`
+
+`xodus-service` gains a dedicated `store_license` dispatcher. The game's
+`XStoreQueryLicenseTokenAsync` request — answered by the runtime provider from
+the shared-foundation patch — is fulfilled by exchanging genuine MSA
+device/user tokens with `licensing.mp.microsoft.com/v8.0/licenseToken` and
+returning Microsoft's signed receipt unchanged. No locally generated tokens
+or entitlement grants; requests are validated and bounded (timeouts and
+response caps). Titles that gate their identity or session flow on a Store
+license receipt need this — without it the title identity service rejects
+the session.
 
 ## Nexus runtime
 

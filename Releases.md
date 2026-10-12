@@ -30,7 +30,7 @@ runtime sources still marked `development`. Unit/native checks are necessary but
 do not establish account sign-in, cloud saves, anti-cheat acceptance or online
 match stability.
 
-At the current public-source checkpoint, version 0.1.0 source and successful CI
-candidates exist, but no stable GitHub Release has been published. The installer
-will become usable for new users once an approved launcher release and matching
-backend/runtime assets are available.
+Stable releases are published: launcher `v0.2.0`, `backend-v0.2.0` and
+`runtime-11.0-20261012-gc276ecb8`. The launcher accepts the newest stable
+backend release at or above its own minimum version, so backend and runtime
+updates no longer require a launcher release.

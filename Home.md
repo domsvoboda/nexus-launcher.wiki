@@ -14,9 +14,10 @@ The project uses two separately downloaded components:
   [Xodus XGameRuntime](https://github.com/xodus-gaming/xgameruntime), with
   additional Nexus compatibility patches.
 
-The source for version **0.1.0** is public. Stable binary downloads will appear
-on the [Releases page](https://github.com/domsvoboda/xodus-nexus/releases) after
-the exact CI-built candidates complete release validation.
+Stable [Releases](https://github.com/domsvoboda/xodus-nexus/releases) are
+published for each component. The launcher discovers backend and runtime
+updates on its own from the newest compatible release — current version
+**0.2.0**.
 
 ## Guides
 
