@@ -11,7 +11,7 @@ completed multiplayer match are separate checks.
 
 | Game | Playable | Confirmed | Known limitations / not confirmed |
 | --- | --- | --- | --- |
-| Gears of War: E-Day | Yes | Launch, account sign-in, existing cloud saves and online lobby | Completed multiplayer match was not separately confirmed |
+| Gears of War: E-Day | Yes | Launch, account sign-in, existing cloud saves and online lobby | Completed multiplayer match was not separately confirmed. With the released 0.1.0 runtime/backend the online identity check can end at the `elias-gutpuncher` identity dialog (offline play works); the online-lobby entry was confirmed with the development stack and the session grant remains timing-dependent |
 | Deep Rock Galactic | Yes | Account sign-in and game lobby | DRG servers do not appear in the server browser; joining multiplayer and cloud saves were not confirmed |
 | Minecraft Dungeons II | No | Game reaches its sign-in screen | Remains stuck at **Signing in** |
 | Forza Horizon 6 | Not confirmed | No successful gameplay test | Launch previously failed or hung |
