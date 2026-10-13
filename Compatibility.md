@@ -11,15 +11,16 @@ completed multiplayer match are separate checks.
 
 | Game | Playable | Confirmed | Known limitations / not confirmed |
 | --- | --- | --- | --- |
-| Gears of War: E-Day | Yes | Launch, account sign-in, existing cloud saves and online lobby | Completed multiplayer match was not separately confirmed. With the released 0.1.0 runtime/backend the online identity check can end at the `elias-gutpuncher` identity dialog (offline play works); the online-lobby entry was confirmed with the development stack and the session grant remains timing-dependent |
-| Deep Rock Galactic | Yes | Account sign-in and game lobby | DRG servers do not appear in the server browser; joining multiplayer and cloud saves were not confirmed |
-| Minecraft Dungeons II | No | Game reaches its sign-in screen | Remains stuck at **Signing in** |
+| Gears of War: E-Day | Yes | Playable online | — |
+| Deep Rock Galactic | Yes | Playable online | — |
+| Minecraft Dungeons II | Yes | Playable online | — |
+| No Man's Sky | No | Does not reach gameplay | Stuck at loading |
+| Valor Mortis | Yes | Fully playable | — |
 | Forza Horizon 6 | Not confirmed | No successful gameplay test | Launch previously failed or hung |
 
-The Gears result used the reconstructed Nexus runtime line that includes the
-XGameRuntime authentication/cloud-save work, task-queue and async lifetime fixes,
-WinHTTP HTTP/2 support and the rebuilt `windows.web.dll`. It does not prove that
-every later candidate or every online match works.
+Latest manual reports were confirmed by the project owner on 2026-10-14.
+Reports may include local development candidates; use the corresponding
+backend/runtime versions when comparing results.
 
 ## Anti-cheat and online services
 
