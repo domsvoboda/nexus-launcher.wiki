@@ -14,11 +14,11 @@ completed multiplayer match are separate checks.
 | Gears of War: E-Day | Yes | Playable online | — |
 | Deep Rock Galactic | Yes | Playable online | — |
 | Minecraft Dungeons II | Yes | Playable online | — |
-| No Man's Sky | No | Does not reach gameplay | Stuck at loading |
+| No Man's Sky | Yes | Playable online | — |
 | Valor Mortis | Yes | Fully playable | — |
-| Forza Horizon 6 | Not confirmed | No successful gameplay test | Launch previously failed or hung |
+| Forza Horizon 6 | Yes | Playable online | — |
 
-Latest manual reports were confirmed by the project owner on 2026-10-14.
+Latest manual reports: 2026-10-14.
 Reports may include local development candidates; use the corresponding
 backend/runtime versions when comparing results.
 
