@@ -17,6 +17,7 @@ completed multiplayer match are separate checks.
 | No Man's Sky | Yes | Playable online | — |
 | Valor Mortis | Yes | Fully playable | — |
 | Forza Horizon 6 | Yes | Playable online | — |
+| Palworld | Yes | Playable online | — |
 
 Latest manual reports: 2026-10-14.
 Reports may include local development candidates; use the corresponding
