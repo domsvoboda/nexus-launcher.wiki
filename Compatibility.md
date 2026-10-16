@@ -19,6 +19,7 @@ but have not been verified. Results can change with game, backend and runtime up
 | Wolfenstein: The Old Blood | Yes | Playable. |
 | Wasteland Remastered | Yes | Playable. |
 | Danganronpa 2 | Yes | Playable. |
+| Sea of Thieves | Yes | Playable online; may remain running after closing the game. |
 | BALL x PIT | Yes | Playable (user report). |
 | TCG Card Shop Simulator | Yes | Playable (user report). |
 | Tony Hawk's Pro Skater 3 + 4 | Partial | Solo playable; multiplayer does not work (user report). |
