@@ -1,70 +1,59 @@
 # Getting started
 
-## Install the launcher
+## Install
 
-Stable builds are published on
-[GitHub Releases](https://github.com/domsvoboda/xodus-nexus/releases). When a
-launcher release is available, the supported x86_64 installer is:
+1. Download the x86_64 Linux AppImage from [Releases](https://github.com/domsvoboda/xodus-nexus/releases).
+2. Make the file executable and open it.
+3. In **Settings**, install the **Nexus backend** and **Nexus runtime**.
+4. Sign in with your Microsoft account.
+
+You need a valid game purchase or subscription. Compatibility varies by game;
+check [[Compatibility]] before downloading a large title.
+
+### SteamOS
+
+Use launcher 0.3.2 or newer with backend 0.2.3 or newer. These versions are
+currently awaiting release. They use the launcher's own sign-in window and
+activate the installed KDE keyring when needed, without modifying the read-only
+system partition. Complete any keyring setup or unlock prompt.
+
+### Application-menu installation
+
+On supported Arch-based, Debian/Ubuntu and Fedora systems, this installer sets
+up the launcher and its desktop entry:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/domsvoboda/xodus-nexus/main/scripts/install.sh | bash
 ```
 
-The installer adds the AppImage and its desktop entry. The AppImage intentionally
-does not bundle the backend or Wine/Proton. Until the first stable binary release
-is published, the public repository contains source and CI candidates only.
+On SteamOS, use the AppImage instructions above instead of changing system packages.
 
-GTK 3, WebKitGTK 4.1 and a desktop secret service are required. The installer
-handles the known packages on Arch-based, Debian/Ubuntu and Fedora systems.
+## Find and install games
 
-## Install the backend and runtime
+**My Library** shows owned, Game Pass and locally installed games. Use
+**Access**, **Play state** and title search to narrow the list. **Owned** means
+purchase access, not subscription access.
 
-On first launch, open **Settings** and install:
+Use **Store** to browse the full catalog. Only supported PC packages with a
+verified license can be installed. **Install Queue** provides progress,
+pause, resume and errors.
 
-1. **Nexus backend** — a checksum-verified, precompiled patched Xodus package.
-2. **Nexus runtime** — the single shared runtime used by every game.
-
-Normal installation does not require Rust, Cargo, Git or `protoc`. Both packages
-are downloaded from Nexus Releases and validated before activation. Older
-versioned packages remain available locally for rollback. Source-build controls
-are available under **Advanced / Diagnostics** for developers.
-
-## Sign in and install a game
-
-Use **Sign in via Xodus**. The launcher can display the stored account name on
-later starts, but that label alone is not a fresh online-token validation.
-
-Search the **Store** and select **Install**. The backend checks the account's
-actual purchase or subscription entitlement. Store listings can include bundles,
-add-ons, console products or unsupported package formats; being listed does not
-guarantee that a directly installable Windows.Desktop package exists.
-
-The **Install Queue** shows full-game progress and errors. Finished or failed
-entries can be removed without deleting downloaded game files. Existing
-installations can also be imported into **My Library**.
+For installed games, **Manage content** lists related campaign and add-on
+packages. Install the licensed content you need, then restart the game.
 
 ## Play and manage games
 
-Use **Play** in the library. Every title follows the same generic manifest-based
-launch path and the same active runtime; there are no per-game runtime forks.
-Each game keeps a separate compatibility prefix.
+Select **Play** in My Library. Right-click a game to browse its files, change
+settings, install VC++ prerequisites, create shortcuts or remove it.
 
-Right-click a library item to browse files, open custom settings, install or
-update the VC++ prerequisite, or remove the game. Removal asks whether the files
-should be kept. Verbose game logging is under **Settings → Advanced /
-Diagnostics** and should normally remain disabled.
+Install launcher, backend and runtime updates from **Settings**.
+**Check game updates** in My Library checks installed game versions.
 
-Xbox sign-in, cloud saves, anti-cheat and online services remain title-dependent.
-See [[Compatibility]] for what was actually tested.
+## Troubleshooting
 
-Default locations are:
+- **Sign-in:** complete Microsoft and desktop-keyring prompts. Check that the launcher and backend are up to date.
+- **VC++ required:** right-click the game and select **Install / update VC++**.
+- **Installation or launch failure:** [open an issue](https://github.com/domsvoboda/xodus-nexus/issues) with the game name, exact error, component versions and distribution.
 
-```text
-~/Games/Xodus Nexus/                    game installations
-~/.local/share/xodus-nexus/runtimes/    runtime releases
-~/.local/share/xodus-nexus/compatdata/  per-game prefixes
-~/.local/share/xodus-nexus/logs/        launch logs
-```
-
-These locations can be changed in **Settings → Storage and launch paths**.
-Redact account identifiers, tokens and private paths before sharing diagnostics.
+Keep verbose logging disabled unless requested. Remove credentials, tokens and
+private paths before sharing logs. Never attach game files or saves.

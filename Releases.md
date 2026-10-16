@@ -1,36 +1,19 @@
-# Releases
+# Releases and updates
 
-Xodus Nexus versions three independently downloaded artifacts:
+Published downloads and release notes are available on
+[GitHub Releases](https://github.com/domsvoboda/xodus-nexus/releases).
 
-| Artifact | Contents |
-| --- | --- |
-| Launcher | AppImage and desktop UI |
-| Nexus backend | Patched Xodus CLI/service and corresponding source |
-| Nexus runtime | Xodus Proton-based shared compatibility runtime and source |
+Update the launcher, Nexus backend and Nexus runtime from **Settings**.
+They are distributed separately. Check each release's minimum component
+requirements and update the required components together.
 
-Pushes and pull requests build temporary CI candidates. They never publish a
-stable release automatically. A stable artifact must come from a successful
-`main` workflow and carry `candidate.json`, exact commit/run identity, SHA-512
-sidecars and corresponding source where required.
+## Maintainer release process
 
-## Promotion process
+1. Merge reviewed source into main.
+2. Let main CI build the required distribution candidates.
+3. Verify and approve the exact candidate.
+4. Run **Promote tested candidate** to publish those files without rebuilding.
 
-1. Download the exact CI artifact and verify its manifest and checksums.
-2. Test those exact bytes. Runtime/backend candidates require real-game checks
-   in addition to automated probes.
-3. Record the tested run, commit, manifest hash, tester and honest evidence in
-   `.github/release-validation.json` through review.
-4. Manually run **Promote tested candidate** with explicit release approval.
-
-Promotion reuses the tested files; it does not rebuild them. Expired candidates
-must be rebuilt and retested rather than described as equivalent.
-
-The release workflow refuses unapproved candidates, PR merge artifacts and
-runtime sources still marked `development`. Unit/native checks are necessary but
-do not establish account sign-in, cloud saves, anti-cheat acceptance or online
-match stability.
-
-Stable releases are published: launcher `v0.2.0`, `backend-v0.2.0` and
-`runtime-11.0-20261012-gc276ecb8`. The launcher accepts the newest stable
-backend release at or above its own minimum version, so backend and runtime
-updates no longer require a launcher release.
+Develop and pull requests run source checks, not distribution builds.
+Stable publication requires explicit approval; a successful build alone does
+not publish a release.

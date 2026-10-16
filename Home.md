@@ -1,38 +1,24 @@
 # Xodus Nexus documentation
 
-Xodus Nexus is an independent Microsoft Store PC game launcher for Linux,
-built on [Xodus](https://github.com/xodus-gaming/xodus). It provides Store
-browsing, entitlement-aware installs, a game library and a common launch path
-for supported Windows.Desktop MSIXVC games.
-
-The project uses two separately downloaded components:
-
-- **Nexus backend** — a pinned, patched build of Xodus for authentication,
-  entitlement checks, downloads and launch preparation.
-- **Nexus runtime** — one shared runtime built on
-  [Xodus Proton](https://github.com/xodus-gaming/Proton) and
-  [Xodus XGameRuntime](https://github.com/xodus-gaming/xgameruntime), with
-  additional Nexus compatibility patches.
-
-Stable [Releases](https://github.com/domsvoboda/xodus-nexus/releases) are
-published for each component. The launcher discovers backend and runtime
-updates on its own from the newest compatible release — current version
-**0.2.0**.
+Xodus Nexus installs and runs supported Microsoft Store PC games on Linux,
+including games available through Game Pass. You sign in with your Microsoft
+account and need a valid purchase or subscription.
 
 ## Guides
 
-- [[Getting started]] — installation, sign-in and game management
-- [[Compatibility]] — manually tested titles and known limitations
-- [[Development]] — building and contributing
-- [[Releases]] — candidate verification and stable promotion
-- [[Compatibility patches]] — backend and runtime architecture
+- [[Getting started]]: installation, sign-in and game management
+- [[Compatibility]]: reported game results and known limitations
+- [[Development]]: building and contributing
+- [[Releases]]: updates and release process
+- [[Compatibility patches]]: backend and runtime architecture
 
-## UI preview
+## Components
 
-![Xodus Nexus demo](https://raw.githubusercontent.com/domsvoboda/xodus-nexus/main/docs/screenshots/demo.gif)
+The launcher provides the Store, library and install queue. The separately
+downloaded Nexus backend handles authentication, licenses and downloads.
+The Nexus runtime runs supported games.
 
-The preview uses sample data. Store artwork and a title appearing in the UI are
-not compatibility claims.
+[Downloads](https://github.com/domsvoboda/xodus-nexus/releases) ·
+[Report an issue](https://github.com/domsvoboda/xodus-nexus/issues)
 
-Xodus Nexus is not affiliated with Microsoft or Xbox. A valid entitlement is
-required to download a game.
+Xodus Nexus is independent and is not affiliated with Microsoft or Xbox.

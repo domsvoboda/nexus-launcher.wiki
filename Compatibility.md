@@ -1,47 +1,34 @@
 # Compatibility
 
-This is a manually tested list, not a universal compatibility database. Other
-games may work, partially work or fail. Results can change with the game,
-backend, runtime and service versions.
+These results come from manual testing and user reports. Other games may work,
+but have not been verified. Results can change with game, backend and runtime updates.
 
-Installation, launch, account sign-in, save synchronization, lobby access and a
-completed multiplayer match are separate checks.
+| Game | Playable | Status |
+| --- | --- | --- |
+| Gears of War: E-Day | Yes | Playable online. |
+| Deep Rock Galactic | Yes | Playable online. |
+| Minecraft Dungeons II | Yes | Playable online. |
+| No Man's Sky | Yes | Playable online. |
+| Valor Mortis | Yes | Fully playable. |
+| Forza Horizon 6 | Yes | Playable online. |
+| Palworld | Yes | Playable online. |
+| DOOM Eternal | Yes | Playable. |
+| The Outer Worlds 2 | Yes | Playable (manual report). |
+| Wolfenstein: The Old Blood | Yes | Playable (manual report). |
+| Wasteland Remastered | Yes | Playable (manual report). |
+| Danganronpa 2 | Yes | Playable (manual report). |
+| The Witcher 3 | No | Currently crashes on launch (manual report). |
 
-## Tested games
+Latest reports: 2026-10-16.
 
-| Game | Playable | Confirmed | Known limitations / not confirmed |
-| --- | --- | --- | --- |
-| Gears of War: E-Day | Yes | Playable online | — |
-| Deep Rock Galactic | Yes | Playable online | — |
-| Minecraft Dungeons II | Yes | Playable online | — |
-| No Man's Sky | Yes | Playable online | — |
-| Valor Mortis | Yes | Fully playable | — |
-| Forza Horizon 6 | Yes | Playable online | — |
-| Palworld | Yes | Playable online | — |
+## Online play and anti-cheat
 
-Latest manual reports: 2026-10-14.
-Reports may include local development candidates; use the corresponding
-backend/runtime versions when comparing results.
+Online services, cloud saves and anti-cheat support vary by game. Nexus uses the
+original game launcher and supported Proton compatibility components. It does
+not bypass ownership checks or anti-cheat requirements.
 
-## Anti-cheat and online services
+## Report a game
 
-Detecting Easy Anti-Cheat does not mean a title is offline-only. Nexus uses the
-game's original launcher and, when installed, Valve's official Proton Easy
-Anti-Cheat compatibility runtime. The game developer must still enable a Linux-
-compatible deployment. Nexus does not fabricate attestation or bypass integrity
-checks.
-
-Gears reaching an online lobby replaces the project's earlier blanket
-offline-only warning for that title. It is not evidence that every EAC game or
-every EAC configuration is supported.
-
-Xbox APIs and cloud saves are supplied by the shared open-source runtime and can
-vary by game. MSIXVC support likewise does not imply support for bundles,
-console-only packages or every Microsoft Store format.
-
-## Reporting another game
-
-Include the Store Product ID, game version, launcher/backend/runtime versions,
-distribution and GPU/driver, plus the result for launch, sign-in, saves, lobby,
-match and normal exit. Explicitly mark skipped checks. Never attach credentials,
-raw tokens, game files or saves.
+Include the game name and Store Product ID, component versions, distribution,
+GPU/driver and what worked or failed. Distinguish launching, sign-in, saves and
+online play. Do not share credentials, tokens, game files or saves.
