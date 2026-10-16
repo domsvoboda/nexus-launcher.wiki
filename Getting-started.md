@@ -10,6 +10,12 @@
 You need a valid game purchase or subscription. Compatibility varies by game;
 check [[Compatibility]] before downloading a large title.
 
+### Passkey sign-in
+
+If Microsoft sign-in waits on a passkey or security key, choose **Continue in
+browser** in the sign-in window. Google Chrome must be installed on the computer;
+other browsers are not supported for this option. Requires launcher 0.3.3 or newer.
+
 ### SteamOS
 
 Use launcher 0.3.2 or newer with backend 0.2.3 or newer. They use the launcher's
