@@ -24,13 +24,14 @@ but have not been verified. Results can change with game, backend and runtime up
 | Danganronpa 2 | Yes | Playable. |
 | Neon Abyss 2 | Yes | Playable. |
 | Hollow Knight: Voidheart Edition | Yes | Playable. |
+| Avowed | Yes | Playable. |
 | Sea of Thieves | Yes | Playable online; normal exit requires the unreleased runtime fix. |
 | BALL x PIT | Yes | Playable (user report). |
 | TCG Card Shop Simulator | Yes | Playable (user report). |
 | Tony Hawk's Pro Skater 3 + 4 | Partial | Solo playable; multiplayer does not work (user report). |
 | The Witcher 3 | No | Currently crashes on launch. |
 
-Latest reports: 2026-10-16.
+Latest reports: 2026-10-17.
 
 ## Online play and anti-cheat
 
