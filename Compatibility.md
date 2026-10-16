@@ -19,6 +19,9 @@ but have not been verified. Results can change with game, backend and runtime up
 | Wolfenstein: The Old Blood | Yes | Playable. |
 | Wasteland Remastered | Yes | Playable. |
 | Danganronpa 2 | Yes | Playable. |
+| BALL x PIT | Yes | Playable (user report). |
+| TCG Card Shop Simulator | Yes | Playable (user report). |
+| Tony Hawk's Pro Skater 3 + 4 | Partial | Solo playable; multiplayer does not work (user report). |
 | The Witcher 3 | No | Currently crashes on launch. |
 
 Latest reports: 2026-10-16.
