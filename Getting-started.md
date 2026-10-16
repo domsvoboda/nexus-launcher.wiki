@@ -12,8 +12,8 @@ check [[Compatibility]] before downloading a large title.
 
 ### SteamOS
 
-Use launcher 0.3.2 or newer with backend 0.2.3 or newer. These versions are
-currently awaiting release. They use the launcher's own sign-in window and
+Use launcher 0.3.2 or newer with backend 0.2.3 or newer. They use the launcher's
+own sign-in window and
 activate the installed KDE keyring when needed, without modifying the read-only
 system partition. Complete any keyring setup or unlock prompt.
 
