@@ -7,7 +7,10 @@ but have not been verified. Results can change with game, backend and runtime up
 | --- | --- | --- |
 | Gears of War: E-Day | Yes | Playable online. |
 | Deep Rock Galactic | Yes | Playable online. |
+| Minecraft Dungeons | Yes | Playable online with the unreleased launcher fix. |
 | Minecraft Dungeons II | Yes | Playable online. |
+| Minecraft for Windows | Yes | Playable online. |
+| Minecraft Launcher | Yes | Sign-in, Java download and startup work with the unreleased launcher fix; Java online unverified. |
 | No Man's Sky | Yes | Playable online. |
 | Valor Mortis | Yes | Fully playable. |
 | Forza Horizon 6 | Yes | Playable online. |
@@ -19,7 +22,9 @@ but have not been verified. Results can change with game, backend and runtime up
 | Wolfenstein: The Old Blood | Yes | Playable. |
 | Wasteland Remastered | Yes | Playable. |
 | Danganronpa 2 | Yes | Playable. |
-| Sea of Thieves | Yes | Playable online; may remain running after closing the game. |
+| Neon Abyss 2 | Yes | Playable. |
+| Hollow Knight: Voidheart Edition | Yes | Playable. |
+| Sea of Thieves | Yes | Playable online; normal exit requires the unreleased runtime fix. |
 | BALL x PIT | Yes | Playable (user report). |
 | TCG Card Shop Simulator | Yes | Playable (user report). |
 | Tony Hawk's Pro Skater 3 + 4 | Partial | Solo playable; multiplayer does not work (user report). |
