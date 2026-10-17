@@ -26,7 +26,7 @@ but have not been verified. Results can change with game, backend and runtime up
 | Hollow Knight: Voidheart Edition | Yes | Playable. |
 | Avowed | Yes | Playable. |
 | Mortal Shell: Enhanced Edition | Yes | Playable (user report). |
-| Sea of Thieves | Yes | Playable online; normal exit requires the unreleased runtime fix. |
+| Sea of Thieves | Yes | Playable online. |
 | BALL x PIT | Yes | Playable (user report). |
 | TCG Card Shop Simulator | Yes | Playable (user report). |
 | Tony Hawk's Pro Skater 3 + 4 | Partial | Solo playable; multiplayer does not work (user report). |
