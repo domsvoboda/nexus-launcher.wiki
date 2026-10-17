@@ -25,6 +25,7 @@ but have not been verified. Results can change with game, backend and runtime up
 | Neon Abyss 2 | Yes | Playable. |
 | Hollow Knight: Voidheart Edition | Yes | Playable. |
 | Avowed | Yes | Playable. |
+| Mortal Shell: Enhanced Edition | Yes | Playable (user report). |
 | Sea of Thieves | Yes | Playable online; normal exit requires the unreleased runtime fix. |
 | BALL x PIT | Yes | Playable (user report). |
 | TCG Card Shop Simulator | Yes | Playable (user report). |
