@@ -51,7 +51,7 @@ but have not been verified. Results can change with game, backend and runtime up
 | SIGNALIS | Yes | Playable. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
 | DREDGE | Yes | Playable. ([user report](https://github.com/domsvoboda/xodus-nexus/issues/106)) |
 | Warhammer 40,000: Space Marine 2 | Yes | Playable; online unverified. ([user report](https://github.com/domsvoboda/xodus-nexus/issues/106)) |
-| Indiana Jones and the Great Circle | No | Crashes after the publisher logo. ([user report](https://github.com/domsvoboda/xodus-nexus/issues/78)) |
+| Indiana Jones and the Great Circle | Yes | First mission playable with an unreleased runtime fix. The published runtime still has a [startup crash](https://github.com/domsvoboda/xodus-nexus/issues/78). |
 | Microsoft Jewel | No | Crashes at launch. ([user report](https://github.com/domsvoboda/xodus-nexus/issues/107)) |
 | Microsoft Bubble | No | Crashes at launch. ([user report](https://github.com/domsvoboda/xodus-nexus/issues/107)) |
 | AI: THE SOMNIUM FILES - nirvanA Initiative | Yes | Playable; Store ID detection issue reported. ([user report](https://github.com/domsvoboda/xodus-nexus/issues/107)) |
@@ -68,7 +68,7 @@ but have not been verified. Results can change with game, backend and runtime up
 | Remnant II | Unverified | Starts and exits cleanly; gameplay and online were not detailed. ([user report](https://github.com/domsvoboda/xodus-nexus/issues/34#issuecomment-6190973665)) |
 | The Witcher 3 | No | Currently crashes on launch. |
 
-Latest reports: 2026-10-17.
+Latest reports: 2026-10-18.
 
 User reports describe individual setups, not universal compatibility. Conflicting
 results are retained in the status notes. Online play is listed only when
