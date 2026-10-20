@@ -10,6 +10,14 @@
 You need a valid game purchase or subscription. Compatibility varies by game;
 check [[Compatibility]] before downloading a large title.
 
+### System keyring
+
+The system keyring (KDE Wallet or GNOME Keyring) stores your Microsoft sign-in
+credentials so you do not need to sign in each time. Sign-in requires an enabled,
+unlocked keyring with Secret Service support. On KDE, check **System Settings →
+KDE Wallet**. Complete wallet setup and unlock it in Desktop Mode before using
+Steam Game Mode, where prompts may not be visible. Keep the wallet password enabled.
+
 ### Passkey sign-in
 
 If Microsoft sign-in waits on a passkey or security key, choose **Continue in
