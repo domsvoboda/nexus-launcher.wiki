@@ -17,6 +17,7 @@ Use the latest launcher, backend and runtime available in **Settings**.
 | Forza Horizon 6 | Yes | Playable online; some setups need [VC++ prerequisites](https://github.com/domsvoboda/xodus-nexus/issues/96). [Loading failures](https://github.com/domsvoboda/xodus-nexus/issues/13) also reported. |
 | Palworld | Yes | Playable online. |
 | DOOM Eternal | Yes | Playable. |
+| Microsoft Flight Simulator 2024 | Partial | Unreleased runtime: gameplay works, but sign-in can stall. Multiplayer unverified. |
 | DOOM: The Dark Ages | Yes | Playable (user report). |
 | Fallout 76 | Yes | Playable online; [one reported setup](https://github.com/domsvoboda/xodus-nexus/issues/9#issuecomment-6227548598) requires gamescope to display correctly. |
 | The Outer Worlds 2 | Yes | Playable. |
@@ -73,7 +74,7 @@ Use the latest launcher, backend and runtime available in **Settings**.
 | World War Z | Partial | Connects to online services and starts Quick Match search; joining a match is unverified. |
 | Balatro | Yes | Playable. |
 
-Latest reports: 2026-10-20.
+Latest reports: 2026-10-26.
 
 User reports describe individual setups, not universal compatibility. Conflicting
 results are retained in the status notes. Online play is listed only when
