@@ -6,6 +6,9 @@ Use the latest launcher, backend and runtime available in **Settings**.
 
 | Game | Playable | Status |
 | --- | --- | --- |
+| Age of Empires: Definitive Edition | Partial | Unreleased runtime: menu and sign-in work; Multiplayer and LAN menus enabled. Gameplay unverified. |
+| Age of Empires II: Definitive Edition | Yes | Unreleased runtime: single-player gameplay works. Online play unverified. |
+| Forza Motorsport | Partial | Unreleased runtime: intro completed. Online play unverified. |
 | Age of Empires IV | Startup verified | Unreleased runtime: starts successfully; online play unverified. |
 | Gears of War: E-Day | Yes | Playable online; Xbox playing status works. |
 | Deep Rock Galactic | Yes | Playable online. |
@@ -77,7 +80,7 @@ Use the latest launcher, backend and runtime available in **Settings**.
 | World War Z | Partial | Connects to online services and starts Quick Match search; joining a match is unverified. |
 | Balatro | Yes | Playable. |
 
-Latest reports: 2026-10-26.
+Latest reports: 2026-10-30.
 
 User reports describe individual setups, not universal compatibility. Conflicting
 results are retained in the status notes. Online play is listed only when
