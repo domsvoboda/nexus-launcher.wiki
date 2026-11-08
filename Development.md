@@ -22,13 +22,13 @@ are built only on main. Promotion reuses those files without rebuilding.
 
 ## Backend and runtime
 
-The [backend reference](https://github.com/domsvoboda/xodus-nexus/blob/main/scripts/BACKEND.md)
-and [runtime reference](https://github.com/domsvoboda/xodus-nexus/blob/main/scripts/SHARED_RUNTIME.md)
+The [backend reference](https://github.com/domsvoboda/nexus-launcher/blob/main/scripts/BACKEND.md)
+and [runtime reference](https://github.com/domsvoboda/nexus-launcher/blob/main/scripts/SHARED_RUNTIME.md)
 contain build dependencies, commands and source locks.
 
 Use isolated build directories and test profiles. Do not modify active game
 installations, original executables or personal saves. CI must not use real
 Microsoft accounts or game saves.
 
-See [CONTRIBUTING](https://github.com/domsvoboda/xodus-nexus/blob/main/CONTRIBUTING.md)
+See [CONTRIBUTING](https://github.com/domsvoboda/nexus-launcher/blob/main/CONTRIBUTING.md)
 for contribution requirements.

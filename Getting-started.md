@@ -2,9 +2,9 @@
 
 ## Install
 
-1. Download the x86_64 Linux AppImage from [Releases](https://github.com/domsvoboda/xodus-nexus/releases).
+1. Download the x86_64 Linux AppImage from [Releases](https://github.com/domsvoboda/nexus-launcher/releases).
 2. Make the file executable and open it.
-3. In **Settings**, install the **Nexus backend** and **Nexus runtime**.
+3. In **Settings**, install the **Nexus backend** and **Nexus Runtime**.
 4. Sign in with your Microsoft account.
 
 You need a valid game purchase or subscription. Compatibility varies by game;
@@ -37,7 +37,7 @@ On supported Arch-based, Debian/Ubuntu and Fedora systems, this installer sets
 up the launcher and its desktop entry:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/domsvoboda/xodus-nexus/main/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/domsvoboda/nexus-launcher/main/scripts/install.sh | bash
 ```
 
 On SteamOS, use the AppImage instructions above instead of changing system packages.
@@ -67,7 +67,7 @@ Install launcher, backend and runtime updates from **Settings**.
 
 - **Sign-in:** complete Microsoft and desktop-keyring prompts. Check that the launcher and backend are up to date.
 - **VC++ required:** right-click the game and select **Install / update VC++**.
-- **Installation or launch failure:** [open an issue](https://github.com/domsvoboda/xodus-nexus/issues) with the game name, exact error, component versions and distribution.
+- **Installation or launch failure:** [open an issue](https://github.com/domsvoboda/nexus-launcher/issues) with the game name, exact error, component versions and distribution.
 
 Keep verbose logging disabled unless requested. Remove credentials, tokens and
 private paths before sharing logs. Never attach game files or saves.

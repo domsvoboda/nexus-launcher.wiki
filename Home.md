@@ -1,6 +1,6 @@
-# Xodus Nexus documentation
+# Nexus Launcher documentation
 
-Xodus Nexus installs and runs supported Microsoft Store PC games on Linux,
+Nexus Launcher installs and runs supported Microsoft Store PC games on Linux,
 including games available through Game Pass. You sign in with your Microsoft
 account and need a valid purchase or subscription.
 
@@ -16,9 +16,9 @@ account and need a valid purchase or subscription.
 
 The launcher provides the Store, library and install queue. The separately
 downloaded Nexus backend handles authentication, licenses and downloads.
-The Nexus runtime runs supported games.
+The Nexus Runtime runs supported games.
 
-[Downloads](https://github.com/domsvoboda/xodus-nexus/releases) ·
-[Report an issue](https://github.com/domsvoboda/xodus-nexus/issues)
+[Downloads](https://github.com/domsvoboda/nexus-launcher/releases) ·
+[Report an issue](https://github.com/domsvoboda/nexus-launcher/issues)
 
-Xodus Nexus is independent and is not affiliated with Microsoft or Xbox.
+Nexus Launcher is independent and is not affiliated with Microsoft or Xbox.

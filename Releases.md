@@ -1,9 +1,9 @@
 # Releases and updates
 
 Published downloads and release notes are available on
-[GitHub Releases](https://github.com/domsvoboda/xodus-nexus/releases).
+[GitHub Releases](https://github.com/domsvoboda/nexus-launcher/releases).
 
-Update the launcher, Nexus backend and Nexus runtime from **Settings**.
+Update the launcher, Nexus backend and Nexus Runtime from **Settings**.
 They are distributed separately. Check each release's minimum component
 requirements and update the required components together.
 

@@ -1,4 +1,4 @@
-**Xodus Nexus**
+**Nexus Launcher**
 
 - [[Home]]
 - [[Getting started]]

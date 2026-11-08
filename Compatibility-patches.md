@@ -1,6 +1,6 @@
 # Compatibility architecture
 
-Xodus Nexus uses [Xodus](https://github.com/xodus-gaming/xodus) for Microsoft
+Nexus Launcher uses [Xodus](https://github.com/xodus-gaming/xodus) for Microsoft
 Store authentication and installation, with a shared runtime built on
 [Xodus Wine](https://github.com/xodus-gaming/wine),
 [Xodus XGameRuntime](https://github.com/xodus-gaming/xgameruntime) and
@@ -16,19 +16,19 @@ Downloads support progress reporting, pause, resume and checkpoint recovery.
 Launch preparation resolves executable paths and creates temporary launch views
 without rewriting the original game installation.
 
-The [backend source lock](https://github.com/domsvoboda/xodus-nexus/blob/main/assets/backend-source.lock.json)
+The [backend source lock](https://github.com/domsvoboda/nexus-launcher/blob/main/assets/backend-source.lock.json)
 lists the pinned source and active patches.
-[Backend API and build reference](https://github.com/domsvoboda/xodus-nexus/blob/main/scripts/BACKEND.md)
+[Backend API and build reference](https://github.com/domsvoboda/nexus-launcher/blob/main/scripts/BACKEND.md)
 
 ## Runtime
 
-All games use the same active Nexus runtime. Its compatibility APIs cover
+All games use the same active Nexus Runtime. Its compatibility APIs cover
 account and token handling, networking, Store licensing, package content,
 task queues and save integration. Individual APIs and games can remain unsupported.
 
-The [runtime source lock](https://github.com/domsvoboda/xodus-nexus/blob/main/scripts/runtime-patches.lock.json)
+The [runtime source lock](https://github.com/domsvoboda/nexus-launcher/blob/main/scripts/runtime-patches.lock.json)
 lists the active patches and source pins.
-[Runtime build reference](https://github.com/domsvoboda/xodus-nexus/blob/main/scripts/SHARED_RUNTIME.md)
+[Runtime build reference](https://github.com/domsvoboda/nexus-launcher/blob/main/scripts/SHARED_RUNTIME.md)
 
 ## Licenses and limits
 
