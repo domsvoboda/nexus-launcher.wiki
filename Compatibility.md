@@ -1,111 +1,121 @@
 # Compatibility
 
-These results come from manual testing and user reports. Other games may work,
-but have not been verified. Results can change with game, backend and runtime updates.
-Use the latest launcher, backend and runtime available in **Settings**.
+Results are based on reported setups. **Mixed** means results differ between testers.
 
-| Game | Playable | Status |
-| --- | --- | --- |
-| John Carpenter's Toxic Commando | Yes | Unreleased Standard runtime: connects to other players online. |
-| Persona 3 Reload | Yes | Gameplay, network features and cloud saves work; expansion pass not recognized. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/317)) |
-| Age of Empires: Definitive Edition | Yes | Playable. Online play unverified. |
-| Age of Empires II: Definitive Edition | Yes | Playable. Online play unverified. |
-| Age of Empires III: Definitive Edition | Yes | Playable. Online play unverified. |
-| Forza Motorsport | Partial | Unreleased runtime: intro completed. Online play unverified. |
-| Forza Horizon 5 | Yes | Unreleased Standard runtime: playable; startup can be slow. Online play unverified. |
-| Age of Empires IV | Yes | Playable. Online play unverified. |
-| Batman: Arkham Knight | Yes | Works with Standard and CachyOS runtimes. |
-| Gears of War: E-Day | Yes | Playable online; Xbox playing status works. |
-| Deep Rock Galactic | Yes | Playable online. |
-| Minecraft Dungeons | Yes | Playable online with launcher 0.3.5; [ownership failures](https://github.com/domsvoboda/nexus-launcher/issues/80) also reported on other setups. |
-| Minecraft Dungeons II | Yes | Playable online. |
-| Minecraft for Windows | Yes | Playable online. |
-| Minecraft Launcher | Yes | Sign-in and Java download/startup work with launcher 0.3.5; Java online unverified. [Login failure](https://github.com/domsvoboda/nexus-launcher/issues/107) also reported on another setup. |
-| No Man's Sky | Yes | Playable online. |
-| Valor Mortis | Yes | Fully playable. |
-| Forza Horizon 6 | Yes | Playable online; some setups need [VC++ prerequisites](https://github.com/domsvoboda/nexus-launcher/issues/96). [Loading failures](https://github.com/domsvoboda/nexus-launcher/issues/13) also reported. |
-| Palworld | Yes | Playable online. |
-| DOOM Eternal | Yes | Playable. |
-| Microsoft Flight Simulator 2024 | Partial | Unreleased runtime: sign-in and main menu verified. Multiplayer unverified. |
-| Microsoft Flight Simulator (2020) | Startup verified | Unreleased runtime: reaches Installation Manager. Content download and flights unverified. |
-| SnowRunner | Yes | Unreleased runtime: works. Multiplayer and DLC unverified. |
-| Ori and the Will of the Wisps | Partial | Unreleased Experimental runtime: sign-in and main menu work; gameplay unverified. |
-| Like a Dragon: Infinite Wealth | Partial | Unreleased Experimental runtime: main menu works; gameplay unverified. |
-| DOOM: The Dark Ages | Yes | Playable (user report). |
-| Fallout 76 | Yes | Playable online; [one reported setup](https://github.com/domsvoboda/nexus-launcher/issues/9#issuecomment-6227548598) requires gamescope to display correctly. |
-| The Outer Worlds 2 | Yes | Playable. |
-| Wolfenstein: The Old Blood | Yes | Playable. |
-| Wasteland Remastered | Yes | Playable. |
-| Danganronpa 2 | Yes | Playable. |
-| Neon Abyss 2 | Yes | Playable. |
-| Hollow Knight: Voidheart Edition | Yes | Playable. |
-| Avowed | Yes | Playable. |
-| Mortal Shell: Enhanced Edition | Yes | Playable (user report). |
-| Sea of Thieves | Yes | Playable online. |
-| BALL x PIT | Yes | Playable (user report). |
-| TCG Card Shop Simulator | Yes | Playable (user report). |
-| Tony Hawk's Pro Skater 3 + 4 | Partial | Solo playable; Private Match loads a map. Joining other players and public matchmaking remain unconfirmed. ([#88](https://github.com/domsvoboda/nexus-launcher/issues/88)) |
-| ARC Raiders | No | Launches but cannot connect to online services. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/100)) |
-| Hogwarts Legacy | Yes | Playable. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/110)) |
-| Halo Infinite | Partial | Unreleased Experimental runtime: main menu and campaign start; multiplayer unavailable (offline). |
-| Halo: Campaign Evolved | Yes | Playable; may remain running after quitting. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/97)) |
-| Resonance: A Plague Tale Legacy | Yes | Desktop gameplay and Xbox cloud saves work. Steam Deck exit black screen also reported. ([desktop report](https://github.com/domsvoboda/nexus-launcher/issues/446), [Steam Deck report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| Resident Evil 2 | Yes | Playable; may remain running after quitting. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/110)) |
-| Wreckfest | Yes | Playable. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| TUNIC | Yes | Playable. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| Hades | Yes | Playable. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| Hell Let Loose: Vietnam | No | Crashes after Easy Anti-Cheat initialization on Arch Linux with an Arc A770. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| Human: Fall Flat | Partial | Public online game search fails. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| Wolfenstein II: The New Colossus | Yes | Playable. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| The Dungeon of Naheulbeuk: The Amulet of Chaos | Yes | Playable. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| Soul Hackers 2 | Yes | Playable with launcher 0.3.8 (user report, [#166](https://github.com/domsvoboda/nexus-launcher/issues/166#issuecomment-6285236638)). |
-| Monster Boy and the Cursed Kingdom | Yes | Playable. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| Hollow Knight: Silksong | Yes | Playable. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| Teenage Mutant Ninja Turtles: Shredder's Revenge | Yes | Playable. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition | No | Crashes after the first loading screen. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| ACA NEOGEO METAL SLUG | No | Crashes at launch. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| SIGNALIS | Yes | Playable. ([user report](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing)) |
-| DREDGE | Yes | Playable. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/106)) |
-| Warhammer 40,000: Space Marine 2 | Yes | Playable; online unverified. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/106)) |
-| Indiana Jones and the Great Circle | Yes | First mission playable. ([#78](https://github.com/domsvoboda/nexus-launcher/issues/78)) |
-| Microsoft Jewel | No | Crashes at launch. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/107)) |
-| Microsoft Bubble | No | Crashes at launch. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/107)) |
-| AI: THE SOMNIUM FILES - nirvanA Initiative | Yes | Playable; Store ID detection issue reported. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/107)) |
-| Minecraft Legends | Yes | Playable; an online session starts, but play with friends is unverified. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/107)) |
-| The Elder Scrolls: Arena | No | Crashes at launch. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/107)) |
-| The Elder Scrolls II: Daggerfall | No | Crashes at launch. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/107)) |
-| Wolfenstein: Enemy Territory | Partial | Playable, but cannot join PunkBuster-enabled servers. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/107)) |
-| Hell Let Loose | No | Crashes at startup. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/105)) |
-| Kingdom Come: Deliverance II | Yes | Playable. ([#112](https://github.com/domsvoboda/nexus-launcher/issues/112)) |
-| PAC-MAN MUSEUM+ | No | Stops after the opening logos. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/61)) |
-| Farming Simulator 25 | No | Startup failure reported; updated runtime retest pending. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/62)) |
-| PowerWash Simulator 2 | Yes | Playable. ([#69](https://github.com/domsvoboda/nexus-launcher/issues/69)) |
-| Young Souls | Unverified | Launches in Steam Deck Desktop Mode; gameplay unverified. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/8#issuecomment-6225913594)) |
-| Remnant II | Unverified | Starts and exits cleanly; gameplay and online were not detailed. ([user report](https://github.com/domsvoboda/nexus-launcher/issues/34#issuecomment-6190973665)) |
-| The Witcher 3 | No | Currently crashes on launch. |
-| LIMBO | Yes | Playable. |
-| World War Z | Partial | Connects to online services and starts Quick Match search; joining a match is unverified. |
-| Balatro | Yes | Playable. |
+| Game | Status |
+| --- | --- |
+| John Carpenter's Toxic Commando | Playable. |
+| Persona 3 Reload | Playable. |
+| Age of Empires: Definitive Edition | Playable. |
+| Age of Empires II: Definitive Edition | Playable, online works. |
+| Age of Empires III: Definitive Edition | Playable. |
+| Forza Motorsport | Playable. |
+| Forza Horizon 5 | Mixed. Store prompt can block play. |
+| Age of Empires IV | Playable. |
+| Batman: Arkham Knight | Playable. |
+| Gears of War: E-Day | Campaign playable. Online reports are mixed. |
+| Deep Rock Galactic | Playable, online works. |
+| Minecraft Dungeons | Playable, online works. |
+| Minecraft Dungeons II | Playable, online works. |
+| Minecraft for Windows | Playable, online works. |
+| Minecraft Launcher | Java Edition starts. Gameplay unverified. |
+| No Man's Sky | Playable. Online reports are mixed. |
+| Valor Mortis | Playable. |
+| Forza Horizon 6 | Playable, online works. |
+| Palworld | Playable, online works. |
+| DOOM Eternal | Playable. |
+| Microsoft Flight Simulator 2024 | Mixed. Sign-in or startup can fail. |
+| Microsoft Flight Simulator (2020) | Mixed. Flights work on some setups. |
+| SnowRunner | Playable. |
+| Ori and the Will of the Wisps | Starts. Gameplay unverified. |
+| Like a Dragon: Infinite Wealth | Starts. Gameplay unverified. |
+| DOOM: The Dark Ages | Playable. |
+| Fallout 76 | Playable, online works. |
+| The Outer Worlds 2 | Playable. |
+| Wolfenstein: The Old Blood | Playable. |
+| Wasteland Remastered | Playable. |
+| Danganronpa 2 | Playable. |
+| Neon Abyss 2 | Playable. |
+| Hollow Knight: Voidheart Edition | Playable. |
+| Avowed | Playable. |
+| Mortal Shell: Enhanced Edition | Playable. |
+| Sea of Thieves | Mixed. Startup crashes reported. |
+| BALL x PIT | Playable. |
+| TCG Card Shop Simulator | Playable. |
+| Tony Hawk's Pro Skater 3 + 4 | Solo playable. Multiplayer unverified. |
+| ARC Raiders | Starts. Multiplayer unverified. |
+| Hogwarts Legacy | Playable. |
+| Halo Infinite | Campaign playable. Multiplayer unverified. |
+| Halo: Campaign Evolved | Playable. |
+| Resonance: A Plague Tale Legacy | Mixed. Crashes reported in later chapters. |
+| Resident Evil 2 | Playable. |
+| Wreckfest | Playable. |
+| TUNIC | Playable. |
+| Hades | Playable. |
+| Hell Let Loose: Vietnam | Not playable. |
+| Human: Fall Flat | Partial. Public matchmaking fails. |
+| Wolfenstein II: The New Colossus | Playable. |
+| The Dungeon of Naheulbeuk: The Amulet of Chaos | Playable. |
+| Soul Hackers 2 | Playable. |
+| Monster Boy and the Cursed Kingdom | Playable. |
+| Hollow Knight: Silksong | Playable. |
+| Teenage Mutant Ninja Turtles: Shredder's Revenge | Playable. |
+| DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition | Starts. Gameplay unverified. |
+| ACA NEOGEO METAL SLUG | Not playable. |
+| SIGNALIS | Playable. |
+| DREDGE | Playable. |
+| Warhammer 40,000: Space Marine 2 | Playable. |
+| Indiana Jones and the Great Circle | Mixed. Startup crashes reported. |
+| Microsoft Jewel | Not playable. |
+| Microsoft Bubble | Not playable. |
+| AI: THE SOMNIUM FILES - nirvanA Initiative | Playable. |
+| Minecraft Legends | Playable. |
+| The Elder Scrolls: Arena | Not playable. |
+| The Elder Scrolls II: Daggerfall | Not playable. |
+| Wolfenstein: Enemy Territory | Playable. PunkBuster servers unavailable. |
+| Hell Let Loose | Not playable. |
+| Kingdom Come: Deliverance II | Playable. |
+| PAC-MAN MUSEUM+ | Not playable. |
+| Farming Simulator 25 | Playable. |
+| PowerWash Simulator 2 | Playable. |
+| Young Souls | Starts. Gameplay unverified. |
+| Remnant II | Starts. Gameplay unverified. |
+| The Witcher 3 | Not playable. |
+| LIMBO | Playable. |
+| World War Z | Partial. Joining a match unverified. |
+| Balatro | Playable. |
+| 007 First Light | Starts. Gameplay unverified. |
+| Age of Mythology: Retold | Playable. |
+| Astroneer | Playable. |
+| Back 4 Blood | Solo playable. Online needs a workaround. |
+| Baldur's Gate 3 | Partial. Only verified with local workarounds. |
+| Cities: Skylines II | Mixed. Display issues reported. |
+| Cuphead | Unsupported. |
+| Cyberpunk 2077 | Mixed. Phantom Liberty results vary. |
+| DayZ | Unverified. BattlEye startup failure reported. |
+| Dead by Daylight | Unverified. Startup failure reported. |
+| Dodo Duckie | Playable. Cutscenes are black. |
+| Dune: Awakening | Mixed. BattlEye issues on some setups. |
+| Fallout 4 | Starts. Cloud save issues reported. |
+| Football Manager 26 | Partial. Cloud saves can delay startup. |
+| Football Manager 27 | Playable. |
+| Fortnite | Unsupported. |
+| Forza Horizon 4 | Unsupported. |
+| GUILTY GEAR STRIVE | Playable. |
+| HITMAN World of Assassination | Tutorial playable. |
+| Minishoot' Adventures | Partial. Save loss reported. |
+| Quarantine Zone: The Last Check | Partial. Save failure blocks progression. |
+| Redfall | Startup fix released. Retest pending. |
+| Retro Classics | Playable. |
+| RuneScape: Dragonwilds | Mixed. Audio and launch issues reported. |
+| Starfield | Playable. Save and DLC issues reported. |
+| S.T.A.L.K.E.R. 2: Heart of Chornobyl | Starts. Cost of Hope add-on unverified. |
+| Thronefall | Playable. |
+| Warhammer 40,000: Darktide | Playable. |
+| WUCHANG: Fallen Feathers | Playable. |
 
-Latest reports: 2026-10-30.
-
-User reports describe individual setups, not universal compatibility. Conflicting
-results are retained in the status notes. Online play is listed only when
-explicitly confirmed; reaching a menu or starting an online session is not a
-confirmed multiplayer match.
-
-The [community spreadsheet](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing),
-shared by @Techzilla44 in [issue #111](https://github.com/domsvoboda/nexus-launcher/issues/111),
-contains submitted hardware and tester details. It is community-maintained.
-
-## Online play and anti-cheat
-
-Online services, cloud saves and anti-cheat support vary by game. Nexus uses the
-original game launcher and supported Proton compatibility components. It does
-not bypass ownership checks or anti-cheat requirements.
+The [community spreadsheet](https://docs.google.com/spreadsheets/d/1HD8fr8XotC2o0seA5TRaiZ3TeltdyUv5aWhxSPeD-6s/edit?usp=sharing), shared by @Techzilla44 in [issue #111](https://github.com/domsvoboda/nexus-launcher/issues/111), has more test and hardware details.
 
 ## Report a game
 
-Include the game name and Store Product ID, component versions, distribution,
-GPU/driver and what worked or failed. Distinguish launching, sign-in, saves and
-online play. Do not share credentials, tokens, game files or saves.
+Use [Compatibility Report](https://github.com/domsvoboda/nexus-launcher/issues/new?template=05-compatibility-report.yml) for test results, including games that work. If you want help with a specific bug or an anti-cheat error, choose the matching [issue form](https://github.com/domsvoboda/nexus-launcher/issues/new/choose).
