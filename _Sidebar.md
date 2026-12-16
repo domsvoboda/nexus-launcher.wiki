@@ -1,8 +1,5 @@
-**Nexus Launcher**
-
-- [[Home]]
-- [[Getting started]]
-- [[Compatibility]]
-- [[Development]]
-- [[Releases]]
-- [[Compatibility patches]]
+- [Home](https://github.com/domsvoboda/nexus-launcher/wiki/Home)
+- [Getting started](https://github.com/domsvoboda/nexus-launcher/wiki/Getting-started)
+- [Troubleshooting](https://github.com/domsvoboda/nexus-launcher/wiki/Troubleshooting)
+- [Compatibility](https://github.com/domsvoboda/nexus-launcher/wiki/Compatibility)
+- [Updates](https://github.com/domsvoboda/nexus-launcher/wiki/Releases)

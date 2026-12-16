@@ -1,24 +1,12 @@
 # Nexus Launcher documentation
 
-Nexus Launcher installs and runs supported Microsoft Store PC games on Linux,
-including games available through Game Pass. You sign in with your Microsoft
-account and need a valid purchase or subscription.
+Play supported Microsoft Store PC games on Linux with a valid purchase or subscription.
 
-## Guides
+- [Getting started](https://github.com/domsvoboda/nexus-launcher/wiki/Getting-started): Install Nexus, sign in, and play your first game.
+- [Troubleshooting](https://github.com/domsvoboda/nexus-launcher/wiki/Troubleshooting): Get help with sign-in, downloads, or a game that won't start.
+- [Compatibility](https://github.com/domsvoboda/nexus-launcher/wiki/Compatibility): Check what other players have tested.
+- [Updates](https://github.com/domsvoboda/nexus-launcher/wiki/Releases): Update Nexus or find a previous release.
 
-- [[Getting started]]: installation, sign-in and game management
-- [[Compatibility]]: reported game results and known limitations
-- [[Development]]: building and contributing
-- [[Releases]]: updates and release process
-- [[Compatibility patches]]: backend and runtime architecture
-
-## Components
-
-The launcher provides the Store, library and install queue. The separately
-downloaded Nexus backend handles authentication, licenses and downloads.
-The Nexus Runtime runs supported games.
-
-[Downloads](https://github.com/domsvoboda/nexus-launcher/releases) ·
-[Report an issue](https://github.com/domsvoboda/nexus-launcher/issues)
+[Report an issue](https://github.com/domsvoboda/nexus-launcher/issues/new/choose) · [For contributors](https://github.com/domsvoboda/nexus-launcher/wiki/Development)
 
 Nexus Launcher is independent and is not affiliated with Microsoft or Xbox.

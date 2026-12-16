@@ -1,19 +1,13 @@
-# Releases and updates
+# Updates
 
-Published downloads and release notes are available on
-[GitHub Releases](https://github.com/domsvoboda/nexus-launcher/releases).
+[Download the latest stable version](https://github.com/domsvoboda/nexus-launcher/releases/latest) or [browse all releases](https://github.com/domsvoboda/nexus-launcher/releases).
 
-Update the launcher, Nexus backend and Nexus Runtime from **Settings**.
-They are distributed separately. Check each release's minimum component
-requirements and update the required components together.
+## Update Nexus
 
-## Maintainer release process
+On 0.6.1 or later, use **Settings → Check for updates → Update all**. Restart when prompted.
 
-1. Merge reviewed source into main.
-2. Let main CI build the required distribution candidates.
-3. Verify and approve the exact candidate.
-4. Run **Promote tested candidate** to publish those files without rebuilding.
+On 0.6.0, or if Nexus can't replace its AppImage, quit Nexus and choose **Upgrade** in the [installer](https://github.com/domsvoboda/nexus-launcher/wiki/Getting-started#install), or [replace the AppImage manually](https://github.com/domsvoboda/nexus-launcher#manual-download).
 
-Develop and pull requests run source checks, not distribution builds.
-Stable publication requires explicit approval; a successful build alone does
-not publish a release.
+## Moving from the old Electron launcher
+
+[Install the native AppImage separately](https://github.com/domsvoboda/nexus-launcher/wiki/Getting-started#install) and sign in again. Keep your existing games and saves. To copy detected saves, review them in **Settings → Advanced → Import saved data**.
