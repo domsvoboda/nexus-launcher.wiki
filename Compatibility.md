@@ -101,6 +101,7 @@ Results are based on reported setups. **Mixed** means results differ between tes
 | Football Manager 27 | Playable. |
 | Fortnite | Unsupported. |
 | Forza Horizon 4 | Unsupported. |
+| Grounded 2 | Playable for about 15 minutes on Nexus 0.6.3, Standard, Bazzite 45. Online not tested ([user report #771](https://github.com/domsvoboda/nexus-launcher/issues/771)). |
 | GUILTY GEAR STRIVE | Playable. |
 | HITMAN World of Assassination | Tutorial playable. |
 | Minishoot' Adventures | Partial. Save loss reported. |
@@ -110,6 +111,7 @@ Results are based on reported setups. **Mixed** means results differ between tes
 | RuneScape: Dragonwilds | Mixed. Audio and launch issues reported. |
 | Starfield | Playable. Save and DLC issues reported. |
 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Starts. Cost of Hope add-on unverified. |
+| Subnautica 2 | Playable for about 30 minutes on Nexus 0.6.3, Standard, Bazzite 45. Online not tested ([user report #770](https://github.com/domsvoboda/nexus-launcher/issues/770)). |
 | Thronefall | Playable. |
 | Warhammer 40,000: Darktide | Playable. |
 | WUCHANG: Fallen Feathers | Playable. |
