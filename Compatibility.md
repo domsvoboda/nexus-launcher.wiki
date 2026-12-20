@@ -92,7 +92,7 @@ Results are based on reported setups. **Mixed** means results differ between tes
 | Cities: Skylines II | Mixed. Display issues reported. |
 | Cuphead | Unsupported. |
 | Cyberpunk 2077 | Mixed. Phantom Liberty results vary. |
-| DayZ | Short online session with BattlEye on a local Standard candidate (Microsoft Store 1.30.89.0). Published runtime and clean shutdown unverified. |
+| DayZ | Playable. |
 | Dead by Daylight | Unverified. Startup failure reported. |
 | Dodo Duckie | Playable. Cutscenes are black. |
 | Dune: Awakening | Mixed. BattlEye issues on some setups. |
